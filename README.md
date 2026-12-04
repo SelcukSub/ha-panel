@@ -1,5 +1,10 @@
 # ha-panel
 
+[![CI](https://github.com/SelcukSub/ha-panel/actions/workflows/ci.yml/badge.svg)](https://github.com/SelcukSub/ha-panel/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+**[Try the live demo](https://selcuksub.github.io/ha-panel/)**: the full panel with a sample home, right in your browser, no Home Assistant needed. Best at 1280×800 or larger.
+
 A touch-first [Home Assistant](https://www.home-assistant.io/) dashboard for a wall-mounted tablet.
 It is a standalone React app that Home Assistant serves from its `www` folder, so it needs no
 custom integration, add-on or Lovelace card. It runs well in a kiosk browser such as Fully Kiosk.
@@ -16,7 +21,7 @@ The UI ships in English and Turkish. Everything specific to your home lives in o
 | **Weather** | **Screensaver** |
 | ![Current weather and a 7-day forecast](docs/screenshots/weather.png) | ![Idle screen with a big clock and room climate](docs/screenshots/screensaver.png) |
 
-All screenshots use the built-in demo home, so you can try the panel without Home Assistant (see [Quick start](#quick-start)).
+All screenshots use the built-in demo home, the same one as the [live demo](https://selcuksub.github.io/ha-panel/).
 
 ## Features
 

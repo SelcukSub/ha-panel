@@ -2,6 +2,7 @@
 !.env.example
 node_modules/
 dist/
+dist-demo/
 .turbo/
 .vercel/
 .DS_Store

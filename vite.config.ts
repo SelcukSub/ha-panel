@@ -11,6 +11,8 @@ export default defineConfig(({ command, mode }) => {
   const isDevServer = command === 'serve';
   return {
     base: './',
+    // `vite build --mode demo` builds only the offline demo page (fixture.html) for GitHub Pages.
+    build: mode === 'demo' ? { outDir: 'dist-demo', rollupOptions: { input: resolve(process.cwd(), 'fixture.html') } } : undefined,
     plugins: [
       react(),
       tailwindcss(),
