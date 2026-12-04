@@ -1,0 +1,342 @@
+{
+  "locale": "en",
+  "currency": "€",
+  "weather": "weather.home",
+  "persons": [
+    "person.alex"
+  ],
+  "energy": [
+    "sensor.living_plug_power",
+    "sensor.hall_plug_power",
+    "sensor.office_plug_power",
+    "sensor.bedroom_plug_power"
+  ],
+  "hidden": [
+    "switch.terrace_relay",
+    "switch.kitchen_spots_relay",
+    "switch.office_ceiling_relay"
+  ],
+  "routines": [
+    {
+      "label": "Morning",
+      "icon": "sunrise",
+      "service": "automation.trigger",
+      "target": "automation.morning_routine"
+    },
+    {
+      "label": "Good night",
+      "icon": "moon",
+      "service": "automation.trigger",
+      "target": "automation.night_routine"
+    },
+    {
+      "label": "Start vacuum",
+      "icon": "vacuum",
+      "service": "vacuum.start",
+      "target": "vacuum.robot_vacuum"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "living",
+      "name": "Living room",
+      "icon": "sofa",
+      "lightGroup": "light.living_room",
+      "lights": [
+        "light.living_spot_1",
+        "light.living_spot_2",
+        "light.living_spot_3",
+        "light.living_spot_4",
+        "light.living_floor_lamp"
+      ],
+      "temperature": "sensor.living_climate_temperature",
+      "humidity": "sensor.living_climate_humidity",
+      "window": "binary_sensor.living_window_contact",
+      "climate": [
+        "climate.living_radiator_1",
+        "climate.living_radiator_2"
+      ],
+      "heatingProgram": {
+        "dayTemp": "input_number.heating_living_day",
+        "nightTemp": "input_number.heating_living_night",
+        "dayStart": "input_datetime.heating_living_day_start",
+        "nightStart": "input_datetime.heating_living_night_start",
+        "active": "binary_sensor.heating_living_day"
+      },
+      "devices": [
+        "media_player.living_tv",
+        "switch.living_plug"
+      ]
+    },
+    {
+      "id": "kitchen",
+      "name": "Kitchen",
+      "icon": "kitchen",
+      "lights": [
+        "light.kitchen_led_strip",
+        "light.kitchen_spot_1",
+        "light.kitchen_spot_2",
+        "light.kitchen_spot_3",
+        "switch.kitchen_spots"
+      ],
+      "temperature": {
+        "entity": "climate.kitchen_radiator",
+        "attribute": "current_temperature"
+      },
+      "window": "binary_sensor.kitchen_window_contact",
+      "climate": [
+        "climate.kitchen_radiator"
+      ],
+      "heatingProgram": {
+        "dayTemp": "input_number.heating_kitchen_day",
+        "nightTemp": "input_number.heating_kitchen_night",
+        "dayStart": "input_datetime.heating_kitchen_day_start",
+        "nightStart": "input_datetime.heating_kitchen_night_start",
+        "active": "binary_sensor.heating_kitchen_day"
+      }
+    },
+    {
+      "id": "bedroom",
+      "name": "Bedroom",
+      "icon": "bed",
+      "lightGroup": "light.bedroom",
+      "lights": [
+        "switch.bedroom_ceiling",
+        "light.bedroom_spot_right",
+        "light.bedroom_spot_left"
+      ],
+      "temperature": "sensor.bedroom_climate_temperature",
+      "humidity": "sensor.bedroom_climate_humidity",
+      "window": "binary_sensor.bedroom_window_contact",
+      "climate": [
+        "climate.bedroom_radiator"
+      ],
+      "heatingProgram": {
+        "dayTemp": "input_number.heating_bedroom_day",
+        "nightTemp": "input_number.heating_bedroom_night",
+        "dayStart": "input_datetime.heating_bedroom_day_start",
+        "nightStart": "input_datetime.heating_bedroom_night_start",
+        "active": "binary_sensor.heating_bedroom_day"
+      },
+      "devices": [
+        "switch.bedroom_plug"
+      ]
+    },
+    {
+      "id": "office",
+      "name": "Office",
+      "icon": "star",
+      "lightGroup": "light.office",
+      "lights": [
+        "switch.office_ceiling",
+        "light.office_spot_right",
+        "light.office_spot_left"
+      ],
+      "devices": [
+        "switch.office_plug"
+      ]
+    },
+    {
+      "id": "hall",
+      "name": "Hallway",
+      "icon": "door",
+      "lights": [
+        "light.hall"
+      ],
+      "window": "binary_sensor.front_door_contact",
+      "devices": [
+        "switch.hall_plug"
+      ]
+    },
+    {
+      "id": "bath",
+      "name": "Bathroom",
+      "icon": "bath",
+      "lights": [
+        "light.bathroom"
+      ]
+    },
+    {
+      "id": "terrace",
+      "name": "Terrace",
+      "icon": "leaf",
+      "lights": [
+        "light.terrace"
+      ],
+      "temperature": "sensor.terrace_climate_temperature",
+      "humidity": "sensor.terrace_climate_humidity"
+    }
+  ],
+  "outdoorRooms": [
+    "terrace"
+  ],
+  "openings": [
+    {
+      "entity": "binary_sensor.front_door_contact",
+      "name": "Front door",
+      "kind": "door"
+    },
+    {
+      "entity": "binary_sensor.living_window_contact",
+      "name": "Living room window"
+    },
+    {
+      "entity": "binary_sensor.kitchen_window_contact",
+      "name": "Kitchen window"
+    },
+    {
+      "entity": "binary_sensor.bedroom_window_contact",
+      "name": "Bedroom window"
+    }
+  ],
+  "vacuum": {
+    "entity": "vacuum.robot_vacuum",
+    "name": "Robot vacuum",
+    "map": "image.robot_vacuum_map",
+    "mode": "select.robot_vacuum_cleaning_mode",
+    "mopAttached": "binary_sensor.robot_vacuum_mop_attached",
+    "battery": "sensor.robot_vacuum_battery",
+    "lastCleanEnd": "sensor.robot_vacuum_last_clean_end",
+    "lastCleanArea": "sensor.robot_vacuum_cleaning_area",
+    "lastCleanMinutes": "sensor.robot_vacuum_cleaning_time",
+    "maintenance": [
+      {
+        "entity": "sensor.robot_vacuum_sensor_time_left",
+        "name": "Sensor cleaning"
+      },
+      {
+        "entity": "sensor.robot_vacuum_filter_time_left",
+        "name": "Filter"
+      },
+      {
+        "entity": "sensor.robot_vacuum_side_brush_time_left",
+        "name": "Side brush"
+      },
+      {
+        "entity": "sensor.robot_vacuum_main_brush_time_left",
+        "name": "Main brush"
+      }
+    ],
+    "rooms": [
+      {
+        "id": 1,
+        "name": "Living room"
+      },
+      {
+        "id": 2,
+        "name": "Kitchen"
+      },
+      {
+        "id": 3,
+        "name": "Hallway"
+      },
+      {
+        "id": 4,
+        "name": "Bedroom"
+      },
+      {
+        "id": 5,
+        "name": "Office"
+      }
+    ]
+  },
+  "media": [
+    {
+      "entity": "media_player.living_tv",
+      "name": "Living room TV",
+      "remote": "remote.living_tv",
+      "renderer": "media_player.living_tv_dlna"
+    }
+  ],
+  "radios": [
+    {
+      "name": "Radio Paradise",
+      "id": "9617a958-0601-11e8-ae97-52543be04c81"
+    },
+    {
+      "name": "BBC Radio 1",
+      "id": "a740cc4c-9563-4fbe-a13f-e7f9e89b7441"
+    },
+    {
+      "name": "FIP Jazz",
+      "id": "5b9ceedf-eb85-11e9-a96c-52543be04c81"
+    }
+  ],
+  "plugs": [
+    {
+      "entity": "switch.living_plug",
+      "name": "Living room plug",
+      "power": "sensor.living_plug_power",
+      "energy": "sensor.living_plug_energy",
+      "countdown": "number.living_plug_countdown"
+    },
+    {
+      "entity": "switch.hall_plug",
+      "name": "Hallway plug",
+      "power": "sensor.hall_plug_power",
+      "energy": "sensor.hall_plug_energy",
+      "countdown": "number.hall_plug_countdown"
+    },
+    {
+      "entity": "switch.office_plug",
+      "name": "Office plug",
+      "power": "sensor.office_plug_power",
+      "energy": "sensor.office_plug_energy",
+      "countdown": "number.office_plug_countdown"
+    },
+    {
+      "entity": "switch.bedroom_plug",
+      "name": "Bedroom plug",
+      "power": "sensor.bedroom_plug_power",
+      "energy": "sensor.bedroom_plug_energy",
+      "countdown": "number.bedroom_plug_countdown"
+    }
+  ],
+  "batteryExclude": [
+    "sensor.robot_vacuum_battery"
+  ],
+  "labels": {
+    "sensor.dimmer_switch_battery": "Dimmer switch",
+    "sensor.terrace_climate_battery": "Terrace climate sensor",
+    "sensor.living_climate_battery": "Living room climate sensor",
+    "sensor.bedroom_climate_battery": "Bedroom climate sensor",
+    "sensor.living_window_battery": "Living room window sensor",
+    "sensor.kitchen_window_battery": "Kitchen window sensor",
+    "sensor.bedroom_window_battery": "Bedroom window sensor",
+    "sensor.front_door_battery": "Front door sensor",
+    "sensor.kitchen_radiator_battery": "Kitchen radiator valve",
+    "sensor.living_radiator_1_battery": "Living room radiator valve 1",
+    "sensor.living_radiator_2_battery": "Living room radiator valve 2",
+    "sensor.bedroom_radiator_battery": "Bedroom radiator valve",
+    "light.kitchen_led_strip": "LED strip",
+    "switch.kitchen_spots": "Other spots"
+  },
+  "system": {
+    "zigbeeBridge": "binary_sensor.zigbee2mqtt_bridge_connection_state",
+    "backup": "sensor.backup_last_successful_automatic_backup"
+  },
+  "energyPrice": 0.32,
+  "shoppingList": "todo.shopping_list",
+  "notifications": [
+    {
+      "entity": "automation.notify_low_battery",
+      "kind": "battery"
+    },
+    {
+      "entity": "automation.notify_zigbee_down",
+      "kind": "zigbee"
+    },
+    {
+      "entity": "automation.notify_backup_failed",
+      "kind": "backup"
+    },
+    {
+      "entity": "automation.notify_front_door",
+      "kind": "door"
+    },
+    {
+      "entity": "automation.notify_left_open",
+      "kind": "leftOpen"
+    }
+  ]
+}

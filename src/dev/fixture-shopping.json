@@ -1,0 +1,26 @@
+{
+  "todo.shopping_list": {
+    "items": [
+      {
+        "uid": "1",
+        "summary": "Milk",
+        "status": "needs_action"
+      },
+      {
+        "uid": "2",
+        "summary": "Bread",
+        "status": "needs_action"
+      },
+      {
+        "uid": "3",
+        "summary": "Coffee",
+        "status": "needs_action"
+      },
+      {
+        "uid": "4",
+        "summary": "Batteries",
+        "status": "completed"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+.env*
+!.env.example
+node_modules/
+dist/
+.turbo/
+.vercel/
+.DS_Store
+.playwright-mcp/
+.superpowers/
+e2e/screenshots/
+test-results/
+playwright-report/

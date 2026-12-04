@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ground: #0E0D0B;
+  --color-surface: #161410;
+  --color-surface-2: #181612;
+  --color-surface-3: #1C1A16;
+  --color-line: #2A2620;
+  --color-line-2: #2E2A24;
+  --color-line-3: #3A352D;
+  --color-ink: #F3EEE4;
+  --color-ink-2: #C9C0B0;
+  --color-ink-3: #A9A194;
+  --color-accent: #F0D3A6;
+  --color-accent-ink: #2A1F12;
+  --color-bronze: #E3C49A;
+  --color-caution: #F0B872;
+  --color-caution-bg: #2A2016;
+  --color-caution-line: #5C4424;
+  --color-alert: #F29A6B;
+  --color-ok: #5FB39A;
+  --color-lit-line: #5A4630;
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-ui: Manrope, "Segoe UI", system-ui, sans-serif;
+}
+
+/* Base rules live in the base layer so Tailwind utilities (text colours, transitions) can override them. */
+@layer base {
+/* Declaring dark support stops Android WebView from algorithmically darkening (inverting) light UI parts. */
+:root { color-scheme: dark; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: var(--color-ground);
+  color: var(--color-ink);
+  font-family: var(--font-ui);
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+  overscroll-behavior: none;
+}
+button { font-family: inherit; color: inherit; cursor: pointer; }
+
+.panel-range::-webkit-slider-thumb { -webkit-appearance: none; width: 12px; height: 44px; border-radius: 6px; background: #FFFDF8; box-shadow: 0 2px 10px rgba(0,0,0,.45); }
+.panel-range::-moz-range-thumb { width: 12px; height: 44px; border: none; border-radius: 6px; background: #FFFDF8; }
+.panel-range:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--color-bronze); }
+
+/* Instant press feedback, drawn inside the element's own rounded shape.
+   No transform: Android WebView can rasterise a scaling rounded element as a square for a few frames. */
+button:not(:disabled), a[href] {
+  transition-property: background-color, border-color, color, box-shadow;
+  transition-duration: 120ms;
+  transition-timing-function: ease-out;
+}
+button:not(:disabled):active, a[href]:active {
+  box-shadow: inset 0 0 0 999px rgba(0, 0, 0, 0.22);
+  transition-duration: 0ms;
+}
+}

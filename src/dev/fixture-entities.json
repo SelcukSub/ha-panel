@@ -1,0 +1,1600 @@
+{
+ "automation.morning_routine": {
+  "entityId": "automation.morning_routine",
+  "state": "on",
+  "attributes": {
+   "id": "morning_routine",
+   "last_triggered": "2026-01-14T20:00:00+00:00",
+   "mode": "single",
+   "current": 0,
+   "friendly_name": "Morning"
+  },
+  "lastChanged": "2026-01-15T09:28:00+00:00",
+  "lastUpdated": "2026-01-15T09:28:00+00:00"
+ },
+ "automation.night_routine": {
+  "entityId": "automation.night_routine",
+  "state": "on",
+  "attributes": {
+   "id": "night_routine",
+   "last_triggered": "2026-01-14T20:00:00+00:00",
+   "mode": "single",
+   "current": 0,
+   "friendly_name": "Good night"
+  },
+  "lastChanged": "2026-01-15T09:48:00+00:00",
+  "lastUpdated": "2026-01-15T09:48:00+00:00"
+ },
+ "automation.notify_backup_failed": {
+  "entityId": "automation.notify_backup_failed",
+  "state": "on",
+  "attributes": {
+   "id": "notify_backup_failed",
+   "last_triggered": null,
+   "mode": "single",
+   "current": 0,
+   "friendly_name": "Panel notification: Backup failed"
+  },
+  "lastChanged": "2026-01-15T09:45:00+00:00",
+  "lastUpdated": "2026-01-15T09:45:00+00:00"
+ },
+ "automation.notify_front_door": {
+  "entityId": "automation.notify_front_door",
+  "state": "on",
+  "attributes": {
+   "id": "notify_front_door",
+   "last_triggered": null,
+   "mode": "single",
+   "current": 0,
+   "friendly_name": "Panel notification: Front door opened"
+  },
+  "lastChanged": "2026-01-15T09:25:00+00:00",
+  "lastUpdated": "2026-01-15T09:25:00+00:00"
+ },
+ "automation.notify_left_open": {
+  "entityId": "automation.notify_left_open",
+  "state": "on",
+  "attributes": {
+   "id": "notify_left_open",
+   "last_triggered": null,
+   "mode": "single",
+   "current": 0,
+   "friendly_name": "Panel notification: Left open on leaving"
+  },
+  "lastChanged": "2026-01-15T09:35:00+00:00",
+  "lastUpdated": "2026-01-15T09:35:00+00:00"
+ },
+ "automation.notify_low_battery": {
+  "entityId": "automation.notify_low_battery",
+  "state": "on",
+  "attributes": {
+   "id": "notify_low_battery",
+   "last_triggered": null,
+   "mode": "single",
+   "current": 0,
+   "friendly_name": "Panel notification: Low battery"
+  },
+  "lastChanged": "2026-01-15T09:25:00+00:00",
+  "lastUpdated": "2026-01-15T09:25:00+00:00"
+ },
+ "automation.notify_zigbee_down": {
+  "entityId": "automation.notify_zigbee_down",
+  "state": "on",
+  "attributes": {
+   "id": "notify_zigbee_down",
+   "last_triggered": null,
+   "mode": "single",
+   "current": 0,
+   "friendly_name": "Panel notification: Zigbee down"
+  },
+  "lastChanged": "2026-01-15T09:57:00+00:00",
+  "lastUpdated": "2026-01-15T09:57:00+00:00"
+ },
+ "binary_sensor.bedroom_window_contact": {
+  "entityId": "binary_sensor.bedroom_window_contact",
+  "state": "off",
+  "attributes": {
+   "device_class": "window",
+   "friendly_name": "Bedroom window"
+  },
+  "lastChanged": "2026-01-15T09:43:00+00:00",
+  "lastUpdated": "2026-01-15T09:43:00+00:00"
+ },
+ "binary_sensor.front_door_contact": {
+  "entityId": "binary_sensor.front_door_contact",
+  "state": "off",
+  "attributes": {
+   "device_class": "door",
+   "friendly_name": "Front door"
+  },
+  "lastChanged": "2026-01-15T09:35:00+00:00",
+  "lastUpdated": "2026-01-15T09:35:00+00:00"
+ },
+ "binary_sensor.heating_bedroom_day": {
+  "entityId": "binary_sensor.heating_bedroom_day",
+  "state": "on",
+  "attributes": {
+   "friendly_name": "Heating Bedroom day schedule"
+  },
+  "lastChanged": "2026-01-15T09:27:00+00:00",
+  "lastUpdated": "2026-01-15T09:27:00+00:00"
+ },
+ "binary_sensor.heating_kitchen_day": {
+  "entityId": "binary_sensor.heating_kitchen_day",
+  "state": "on",
+  "attributes": {
+   "friendly_name": "Heating Kitchen day schedule"
+  },
+  "lastChanged": "2026-01-15T09:46:00+00:00",
+  "lastUpdated": "2026-01-15T09:46:00+00:00"
+ },
+ "binary_sensor.heating_living_day": {
+  "entityId": "binary_sensor.heating_living_day",
+  "state": "on",
+  "attributes": {
+   "friendly_name": "Heating Living room day schedule"
+  },
+  "lastChanged": "2026-01-15T09:51:00+00:00",
+  "lastUpdated": "2026-01-15T09:51:00+00:00"
+ },
+ "binary_sensor.kitchen_window_contact": {
+  "entityId": "binary_sensor.kitchen_window_contact",
+  "state": "on",
+  "attributes": {
+   "device_class": "window",
+   "friendly_name": "Kitchen window"
+  },
+  "lastChanged": "2026-01-15T09:35:00+00:00",
+  "lastUpdated": "2026-01-15T09:35:00+00:00"
+ },
+ "binary_sensor.living_window_contact": {
+  "entityId": "binary_sensor.living_window_contact",
+  "state": "off",
+  "attributes": {
+   "device_class": "window",
+   "friendly_name": "Living room window"
+  },
+  "lastChanged": "2026-01-15T09:39:00+00:00",
+  "lastUpdated": "2026-01-15T09:39:00+00:00"
+ },
+ "binary_sensor.robot_vacuum_mop_attached": {
+  "entityId": "binary_sensor.robot_vacuum_mop_attached",
+  "state": "off",
+  "attributes": {
+   "device_class": "connectivity",
+   "friendly_name": "Mop attached"
+  },
+  "lastChanged": "2026-01-15T09:28:00+00:00",
+  "lastUpdated": "2026-01-15T09:28:00+00:00"
+ },
+ "binary_sensor.zigbee2mqtt_bridge_connection_state": {
+  "entityId": "binary_sensor.zigbee2mqtt_bridge_connection_state",
+  "state": "on",
+  "attributes": {
+   "device_class": "connectivity",
+   "friendly_name": "Zigbee bridge"
+  },
+  "lastChanged": "2026-01-15T09:49:00+00:00",
+  "lastUpdated": "2026-01-15T09:49:00+00:00"
+ },
+ "climate.bedroom_radiator": {
+  "entityId": "climate.bedroom_radiator",
+  "state": "heat",
+  "attributes": {
+   "hvac_modes": [
+    "off",
+    "heat"
+   ],
+   "min_temp": 5,
+   "max_temp": 30,
+   "target_temp_step": 0.5,
+   "current_temperature": 20.1,
+   "temperature": 20.0,
+   "hvac_action": "heating",
+   "friendly_name": "Bedroom radiator",
+   "supported_features": 385
+  },
+  "lastChanged": "2026-01-15T09:23:00+00:00",
+  "lastUpdated": "2026-01-15T09:23:00+00:00"
+ },
+ "climate.kitchen_radiator": {
+  "entityId": "climate.kitchen_radiator",
+  "state": "heat",
+  "attributes": {
+   "hvac_modes": [
+    "off",
+    "heat"
+   ],
+   "min_temp": 5,
+   "max_temp": 30,
+   "target_temp_step": 0.5,
+   "current_temperature": 20.9,
+   "temperature": 20.0,
+   "hvac_action": "idle",
+   "friendly_name": "Kitchen radiator",
+   "supported_features": 385
+  },
+  "lastChanged": "2026-01-15T09:23:00+00:00",
+  "lastUpdated": "2026-01-15T09:23:00+00:00"
+ },
+ "climate.living_radiator_1": {
+  "entityId": "climate.living_radiator_1",
+  "state": "heat",
+  "attributes": {
+   "hvac_modes": [
+    "off",
+    "heat"
+   ],
+   "min_temp": 5,
+   "max_temp": 30,
+   "target_temp_step": 0.5,
+   "current_temperature": 21.3,
+   "temperature": 21.0,
+   "hvac_action": "idle",
+   "friendly_name": "Living room radiator 1",
+   "supported_features": 385
+  },
+  "lastChanged": "2026-01-15T09:44:00+00:00",
+  "lastUpdated": "2026-01-15T09:44:00+00:00"
+ },
+ "climate.living_radiator_2": {
+  "entityId": "climate.living_radiator_2",
+  "state": "heat",
+  "attributes": {
+   "hvac_modes": [
+    "off",
+    "heat"
+   ],
+   "min_temp": 5,
+   "max_temp": 30,
+   "target_temp_step": 0.5,
+   "current_temperature": 21.3,
+   "temperature": 21.0,
+   "hvac_action": "idle",
+   "friendly_name": "Living room radiator 2",
+   "supported_features": 385
+  },
+  "lastChanged": "2026-01-15T09:50:00+00:00",
+  "lastUpdated": "2026-01-15T09:50:00+00:00"
+ },
+ "image.robot_vacuum_map": {
+  "entityId": "image.robot_vacuum_map",
+  "state": "2026-01-14T08:00:00+00:00",
+  "attributes": {
+   "friendly_name": "Vacuum map",
+   "entity_picture": "/api/image_proxy/image.robot_vacuum_map?token=demo"
+  },
+  "lastChanged": "2026-01-15T09:49:00+00:00",
+  "lastUpdated": "2026-01-15T09:49:00+00:00"
+ },
+ "input_datetime.heating_bedroom_day_start": {
+  "entityId": "input_datetime.heating_bedroom_day_start",
+  "state": "07:00:00",
+  "attributes": {
+   "has_date": false,
+   "has_time": true,
+   "editable": true,
+   "hour": 7,
+   "minute": 0,
+   "second": 0,
+   "timestamp": 25200,
+   "friendly_name": "Heating Bedroom day start"
+  },
+  "lastChanged": "2026-01-15T09:55:00+00:00",
+  "lastUpdated": "2026-01-15T09:55:00+00:00"
+ },
+ "input_datetime.heating_bedroom_night_start": {
+  "entityId": "input_datetime.heating_bedroom_night_start",
+  "state": "22:00:00",
+  "attributes": {
+   "has_date": false,
+   "has_time": true,
+   "editable": true,
+   "hour": 22,
+   "minute": 0,
+   "second": 0,
+   "timestamp": 79200,
+   "friendly_name": "Heating Bedroom night start"
+  },
+  "lastChanged": "2026-01-15T09:45:00+00:00",
+  "lastUpdated": "2026-01-15T09:45:00+00:00"
+ },
+ "input_datetime.heating_kitchen_day_start": {
+  "entityId": "input_datetime.heating_kitchen_day_start",
+  "state": "07:00:00",
+  "attributes": {
+   "has_date": false,
+   "has_time": true,
+   "editable": true,
+   "hour": 7,
+   "minute": 0,
+   "second": 0,
+   "timestamp": 25200,
+   "friendly_name": "Heating Kitchen day start"
+  },
+  "lastChanged": "2026-01-15T09:21:00+00:00",
+  "lastUpdated": "2026-01-15T09:21:00+00:00"
+ },
+ "input_datetime.heating_kitchen_night_start": {
+  "entityId": "input_datetime.heating_kitchen_night_start",
+  "state": "22:00:00",
+  "attributes": {
+   "has_date": false,
+   "has_time": true,
+   "editable": true,
+   "hour": 22,
+   "minute": 0,
+   "second": 0,
+   "timestamp": 79200,
+   "friendly_name": "Heating Kitchen night start"
+  },
+  "lastChanged": "2026-01-15T09:22:00+00:00",
+  "lastUpdated": "2026-01-15T09:22:00+00:00"
+ },
+ "input_datetime.heating_living_day_start": {
+  "entityId": "input_datetime.heating_living_day_start",
+  "state": "07:00:00",
+  "attributes": {
+   "has_date": false,
+   "has_time": true,
+   "editable": true,
+   "hour": 7,
+   "minute": 0,
+   "second": 0,
+   "timestamp": 25200,
+   "friendly_name": "Heating Living room day start"
+  },
+  "lastChanged": "2026-01-15T09:49:00+00:00",
+  "lastUpdated": "2026-01-15T09:49:00+00:00"
+ },
+ "input_datetime.heating_living_night_start": {
+  "entityId": "input_datetime.heating_living_night_start",
+  "state": "22:00:00",
+  "attributes": {
+   "has_date": false,
+   "has_time": true,
+   "editable": true,
+   "hour": 22,
+   "minute": 0,
+   "second": 0,
+   "timestamp": 79200,
+   "friendly_name": "Heating Living room night start"
+  },
+  "lastChanged": "2026-01-15T09:24:00+00:00",
+  "lastUpdated": "2026-01-15T09:24:00+00:00"
+ },
+ "input_number.heating_bedroom_day": {
+  "entityId": "input_number.heating_bedroom_day",
+  "state": "20.0",
+  "attributes": {
+   "min": 5,
+   "max": 30,
+   "step": 0.5,
+   "mode": "slider",
+   "unit_of_measurement": "°C",
+   "editable": true,
+   "friendly_name": "Heating Bedroom day"
+  },
+  "lastChanged": "2026-01-15T09:54:00+00:00",
+  "lastUpdated": "2026-01-15T09:54:00+00:00"
+ },
+ "input_number.heating_bedroom_night": {
+  "entityId": "input_number.heating_bedroom_night",
+  "state": "18.0",
+  "attributes": {
+   "min": 5,
+   "max": 30,
+   "step": 0.5,
+   "mode": "slider",
+   "unit_of_measurement": "°C",
+   "editable": true,
+   "friendly_name": "Heating Bedroom night"
+  },
+  "lastChanged": "2026-01-15T09:22:00+00:00",
+  "lastUpdated": "2026-01-15T09:22:00+00:00"
+ },
+ "input_number.heating_kitchen_day": {
+  "entityId": "input_number.heating_kitchen_day",
+  "state": "20.0",
+  "attributes": {
+   "min": 5,
+   "max": 30,
+   "step": 0.5,
+   "mode": "slider",
+   "unit_of_measurement": "°C",
+   "editable": true,
+   "friendly_name": "Heating Kitchen day"
+  },
+  "lastChanged": "2026-01-15T09:47:00+00:00",
+  "lastUpdated": "2026-01-15T09:47:00+00:00"
+ },
+ "input_number.heating_kitchen_night": {
+  "entityId": "input_number.heating_kitchen_night",
+  "state": "17.0",
+  "attributes": {
+   "min": 5,
+   "max": 30,
+   "step": 0.5,
+   "mode": "slider",
+   "unit_of_measurement": "°C",
+   "editable": true,
+   "friendly_name": "Heating Kitchen night"
+  },
+  "lastChanged": "2026-01-15T09:52:00+00:00",
+  "lastUpdated": "2026-01-15T09:52:00+00:00"
+ },
+ "input_number.heating_living_day": {
+  "entityId": "input_number.heating_living_day",
+  "state": "21.0",
+  "attributes": {
+   "min": 5,
+   "max": 30,
+   "step": 0.5,
+   "mode": "slider",
+   "unit_of_measurement": "°C",
+   "editable": true,
+   "friendly_name": "Heating Living room day"
+  },
+  "lastChanged": "2026-01-15T09:40:00+00:00",
+  "lastUpdated": "2026-01-15T09:40:00+00:00"
+ },
+ "input_number.heating_living_night": {
+  "entityId": "input_number.heating_living_night",
+  "state": "18.0",
+  "attributes": {
+   "min": 5,
+   "max": 30,
+   "step": 0.5,
+   "mode": "slider",
+   "unit_of_measurement": "°C",
+   "editable": true,
+   "friendly_name": "Heating Living room night"
+  },
+  "lastChanged": "2026-01-15T09:32:00+00:00",
+  "lastUpdated": "2026-01-15T09:32:00+00:00"
+ },
+ "light.bathroom": {
+  "entityId": "light.bathroom",
+  "state": "off",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Bathroom Ceiling",
+   "color_mode": null,
+   "brightness": null,
+   "color_temp_kelvin": null
+  },
+  "lastChanged": "2026-01-15T09:31:00+00:00",
+  "lastUpdated": "2026-01-15T09:31:00+00:00"
+ },
+ "light.bedroom": {
+  "entityId": "light.bedroom",
+  "state": "off",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Bedroom",
+   "color_mode": null,
+   "brightness": null,
+   "color_temp_kelvin": null,
+   "entity_id": [
+    "light.bedroom_spot_right",
+    "light.bedroom_spot_left"
+   ]
+  },
+  "lastChanged": "2026-01-15T09:31:00+00:00",
+  "lastUpdated": "2026-01-15T09:31:00+00:00"
+ },
+ "light.bedroom_spot_left": {
+  "entityId": "light.bedroom_spot_left",
+  "state": "off",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Bedroom Left spot",
+   "color_mode": null,
+   "brightness": null,
+   "color_temp_kelvin": null
+  },
+  "lastChanged": "2026-01-15T09:53:00+00:00",
+  "lastUpdated": "2026-01-15T09:53:00+00:00"
+ },
+ "light.bedroom_spot_right": {
+  "entityId": "light.bedroom_spot_right",
+  "state": "off",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Bedroom Right spot",
+   "color_mode": null,
+   "brightness": null,
+   "color_temp_kelvin": null
+  },
+  "lastChanged": "2026-01-15T09:56:00+00:00",
+  "lastUpdated": "2026-01-15T09:56:00+00:00"
+ },
+ "light.hall": {
+  "entityId": "light.hall",
+  "state": "off",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Hallway Ceiling",
+   "color_mode": null,
+   "brightness": null,
+   "color_temp_kelvin": null
+  },
+  "lastChanged": "2026-01-15T09:23:00+00:00",
+  "lastUpdated": "2026-01-15T09:23:00+00:00"
+ },
+ "light.kitchen_led_strip": {
+  "entityId": "light.kitchen_led_strip",
+  "state": "on",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Kitchen LED strip",
+   "color_mode": "color_temp",
+   "brightness": 150,
+   "color_temp_kelvin": 3000
+  },
+  "lastChanged": "2026-01-15T09:52:00+00:00",
+  "lastUpdated": "2026-01-15T09:52:00+00:00"
+ },
+ "light.kitchen_spot_1": {
+  "entityId": "light.kitchen_spot_1",
+  "state": "off",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Kitchen Spot 1",
+   "color_mode": null,
+   "brightness": null,
+   "color_temp_kelvin": null
+  },
+  "lastChanged": "2026-01-15T09:35:00+00:00",
+  "lastUpdated": "2026-01-15T09:35:00+00:00"
+ },
+ "light.kitchen_spot_2": {
+  "entityId": "light.kitchen_spot_2",
+  "state": "off",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Kitchen Spot 2",
+   "color_mode": null,
+   "brightness": null,
+   "color_temp_kelvin": null
+  },
+  "lastChanged": "2026-01-15T09:21:00+00:00",
+  "lastUpdated": "2026-01-15T09:21:00+00:00"
+ },
+ "light.kitchen_spot_3": {
+  "entityId": "light.kitchen_spot_3",
+  "state": "off",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Kitchen Spot 3",
+   "color_mode": null,
+   "brightness": null,
+   "color_temp_kelvin": null
+  },
+  "lastChanged": "2026-01-15T09:55:00+00:00",
+  "lastUpdated": "2026-01-15T09:55:00+00:00"
+ },
+ "light.living_floor_lamp": {
+  "entityId": "light.living_floor_lamp",
+  "state": "on",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Living room Floor lamp",
+   "color_mode": "color_temp",
+   "brightness": 120,
+   "color_temp_kelvin": 2400
+  },
+  "lastChanged": "2026-01-15T09:54:00+00:00",
+  "lastUpdated": "2026-01-15T09:54:00+00:00"
+ },
+ "light.living_room": {
+  "entityId": "light.living_room",
+  "state": "on",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Living room",
+   "color_mode": "color_temp",
+   "brightness": 180,
+   "color_temp_kelvin": 2700,
+   "entity_id": [
+    "light.living_spot_1",
+    "light.living_spot_2",
+    "light.living_spot_3",
+    "light.living_spot_4",
+    "light.living_floor_lamp"
+   ]
+  },
+  "lastChanged": "2026-01-15T09:24:00+00:00",
+  "lastUpdated": "2026-01-15T09:24:00+00:00"
+ },
+ "light.living_spot_1": {
+  "entityId": "light.living_spot_1",
+  "state": "on",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Living room Spot 1",
+   "color_mode": "color_temp",
+   "brightness": 180,
+   "color_temp_kelvin": 2700
+  },
+  "lastChanged": "2026-01-15T09:38:00+00:00",
+  "lastUpdated": "2026-01-15T09:38:00+00:00"
+ },
+ "light.living_spot_2": {
+  "entityId": "light.living_spot_2",
+  "state": "on",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Living room Spot 2",
+   "color_mode": "color_temp",
+   "brightness": 180,
+   "color_temp_kelvin": 2700
+  },
+  "lastChanged": "2026-01-15T09:49:00+00:00",
+  "lastUpdated": "2026-01-15T09:49:00+00:00"
+ },
+ "light.living_spot_3": {
+  "entityId": "light.living_spot_3",
+  "state": "on",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Living room Spot 3",
+   "color_mode": "color_temp",
+   "brightness": 180,
+   "color_temp_kelvin": 2700
+  },
+  "lastChanged": "2026-01-15T09:33:00+00:00",
+  "lastUpdated": "2026-01-15T09:33:00+00:00"
+ },
+ "light.living_spot_4": {
+  "entityId": "light.living_spot_4",
+  "state": "on",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Living room Spot 4",
+   "color_mode": "color_temp",
+   "brightness": 180,
+   "color_temp_kelvin": 2700
+  },
+  "lastChanged": "2026-01-15T09:55:00+00:00",
+  "lastUpdated": "2026-01-15T09:55:00+00:00"
+ },
+ "light.office": {
+  "entityId": "light.office",
+  "state": "off",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Office",
+   "color_mode": null,
+   "brightness": null,
+   "color_temp_kelvin": null,
+   "entity_id": [
+    "light.office_spot_right",
+    "light.office_spot_left"
+   ]
+  },
+  "lastChanged": "2026-01-15T09:53:00+00:00",
+  "lastUpdated": "2026-01-15T09:53:00+00:00"
+ },
+ "light.office_spot_left": {
+  "entityId": "light.office_spot_left",
+  "state": "off",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Office Left spot",
+   "color_mode": null,
+   "brightness": null,
+   "color_temp_kelvin": null
+  },
+  "lastChanged": "2026-01-15T09:43:00+00:00",
+  "lastUpdated": "2026-01-15T09:43:00+00:00"
+ },
+ "light.office_spot_right": {
+  "entityId": "light.office_spot_right",
+  "state": "off",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Office Right spot",
+   "color_mode": null,
+   "brightness": null,
+   "color_temp_kelvin": null
+  },
+  "lastChanged": "2026-01-15T09:54:00+00:00",
+  "lastUpdated": "2026-01-15T09:54:00+00:00"
+ },
+ "light.terrace": {
+  "entityId": "light.terrace",
+  "state": "off",
+  "attributes": {
+   "min_color_temp_kelvin": 2000,
+   "max_color_temp_kelvin": 6500,
+   "supported_color_modes": [
+    "color_temp",
+    "xy"
+   ],
+   "supported_features": 44,
+   "friendly_name": "Terrace Lights",
+   "color_mode": null,
+   "brightness": null,
+   "color_temp_kelvin": null
+  },
+  "lastChanged": "2026-01-15T09:55:00+00:00",
+  "lastUpdated": "2026-01-15T09:55:00+00:00"
+ },
+ "media_player.living_tv": {
+  "entityId": "media_player.living_tv",
+  "state": "off",
+  "attributes": {
+   "device_class": "tv",
+   "source_list": [
+    "TV",
+    "HDMI"
+   ],
+   "friendly_name": "Living room TV",
+   "supported_features": 24509
+  },
+  "lastChanged": "2026-01-15T09:52:00+00:00",
+  "lastUpdated": "2026-01-15T09:52:00+00:00"
+ },
+ "media_player.living_tv_dlna": {
+  "entityId": "media_player.living_tv_dlna",
+  "state": "unavailable",
+  "attributes": {
+   "friendly_name": "Living room TV (DLNA)"
+  },
+  "lastChanged": "2026-01-15T09:42:00+00:00",
+  "lastUpdated": "2026-01-15T09:42:00+00:00"
+ },
+ "number.bedroom_plug_countdown": {
+  "entityId": "number.bedroom_plug_countdown",
+  "state": "0",
+  "attributes": {
+   "unit_of_measurement": "s",
+   "min": 0,
+   "max": 86400,
+   "step": 1,
+   "friendly_name": "Bedroom plug timer"
+  },
+  "lastChanged": "2026-01-15T09:55:00+00:00",
+  "lastUpdated": "2026-01-15T09:55:00+00:00"
+ },
+ "number.hall_plug_countdown": {
+  "entityId": "number.hall_plug_countdown",
+  "state": "0",
+  "attributes": {
+   "unit_of_measurement": "s",
+   "min": 0,
+   "max": 86400,
+   "step": 1,
+   "friendly_name": "Hallway plug timer"
+  },
+  "lastChanged": "2026-01-15T09:27:00+00:00",
+  "lastUpdated": "2026-01-15T09:27:00+00:00"
+ },
+ "number.living_plug_countdown": {
+  "entityId": "number.living_plug_countdown",
+  "state": "0",
+  "attributes": {
+   "unit_of_measurement": "s",
+   "min": 0,
+   "max": 86400,
+   "step": 1,
+   "friendly_name": "Living room plug timer"
+  },
+  "lastChanged": "2026-01-15T09:54:00+00:00",
+  "lastUpdated": "2026-01-15T09:54:00+00:00"
+ },
+ "number.office_plug_countdown": {
+  "entityId": "number.office_plug_countdown",
+  "state": "0",
+  "attributes": {
+   "unit_of_measurement": "s",
+   "min": 0,
+   "max": 86400,
+   "step": 1,
+   "friendly_name": "Office plug timer"
+  },
+  "lastChanged": "2026-01-15T09:35:00+00:00",
+  "lastUpdated": "2026-01-15T09:35:00+00:00"
+ },
+ "person.alex": {
+  "entityId": "person.alex",
+  "state": "home",
+  "attributes": {
+   "friendly_name": "Alex"
+  },
+  "lastChanged": "2026-01-15T07:00:00+00:00",
+  "lastUpdated": "2026-01-15T07:00:00+00:00"
+ },
+ "remote.living_tv": {
+  "entityId": "remote.living_tv",
+  "state": "off",
+  "attributes": {
+   "friendly_name": "Living room TV",
+   "supported_features": 0
+  },
+  "lastChanged": "2026-01-15T09:37:00+00:00",
+  "lastUpdated": "2026-01-15T09:37:00+00:00"
+ },
+ "scene.bedroom_nightlight": {
+  "entityId": "scene.bedroom_nightlight",
+  "state": "unknown",
+  "attributes": {
+   "group_name": "Bedroom",
+   "group_type": "room",
+   "name": "Nightlight",
+   "friendly_name": "Bedroom Nightlight"
+  },
+  "lastChanged": "2026-01-15T09:21:00+00:00",
+  "lastUpdated": "2026-01-15T09:21:00+00:00"
+ },
+ "scene.bedroom_read": {
+  "entityId": "scene.bedroom_read",
+  "state": "unknown",
+  "attributes": {
+   "group_name": "Bedroom",
+   "group_type": "room",
+   "name": "Read",
+   "friendly_name": "Bedroom Read"
+  },
+  "lastChanged": "2026-01-15T09:33:00+00:00",
+  "lastUpdated": "2026-01-15T09:33:00+00:00"
+ },
+ "scene.living_movie": {
+  "entityId": "scene.living_movie",
+  "state": "unknown",
+  "attributes": {
+   "group_name": "Living room",
+   "group_type": "room",
+   "name": "Movie",
+   "friendly_name": "Living room Movie"
+  },
+  "lastChanged": "2026-01-15T09:22:00+00:00",
+  "lastUpdated": "2026-01-15T09:22:00+00:00"
+ },
+ "scene.living_read": {
+  "entityId": "scene.living_read",
+  "state": "unknown",
+  "attributes": {
+   "group_name": "Living room",
+   "group_type": "room",
+   "name": "Read",
+   "friendly_name": "Living room Read"
+  },
+  "lastChanged": "2026-01-15T09:55:00+00:00",
+  "lastUpdated": "2026-01-15T09:55:00+00:00"
+ },
+ "scene.living_relax": {
+  "entityId": "scene.living_relax",
+  "state": "unknown",
+  "attributes": {
+   "group_name": "Living room",
+   "group_type": "room",
+   "name": "Relax",
+   "friendly_name": "Living room Relax"
+  },
+  "lastChanged": "2026-01-15T09:21:00+00:00",
+  "lastUpdated": "2026-01-15T09:21:00+00:00"
+ },
+ "select.robot_vacuum_cleaning_mode": {
+  "entityId": "select.robot_vacuum_cleaning_mode",
+  "state": "vacuum",
+  "attributes": {
+   "options": [
+    "vacuum",
+    "vac_and_mop",
+    "mop"
+   ],
+   "friendly_name": "Cleaning mode"
+  },
+  "lastChanged": "2026-01-15T09:35:00+00:00",
+  "lastUpdated": "2026-01-15T09:35:00+00:00"
+ },
+ "sensor.backup_last_successful_automatic_backup": {
+  "entityId": "sensor.backup_last_successful_automatic_backup",
+  "state": "2026-01-15T03:00:00+00:00",
+  "attributes": {
+   "device_class": "timestamp",
+   "friendly_name": "Last automatic backup"
+  },
+  "lastChanged": "2026-01-15T09:24:00+00:00",
+  "lastUpdated": "2026-01-15T09:24:00+00:00"
+ },
+ "sensor.bedroom_climate_battery": {
+  "entityId": "sensor.bedroom_climate_battery",
+  "state": "90",
+  "attributes": {
+   "device_class": "battery",
+   "state_class": "measurement",
+   "unit_of_measurement": "%",
+   "friendly_name": "Bedroom climate sensor"
+  },
+  "lastChanged": "2026-01-15T09:25:00+00:00",
+  "lastUpdated": "2026-01-15T09:25:00+00:00"
+ },
+ "sensor.bedroom_climate_humidity": {
+  "entityId": "sensor.bedroom_climate_humidity",
+  "state": "48.0",
+  "attributes": {
+   "device_class": "humidity",
+   "state_class": "measurement",
+   "unit_of_measurement": "%",
+   "friendly_name": "Bedroom humidity"
+  },
+  "lastChanged": "2026-01-15T09:29:00+00:00",
+  "lastUpdated": "2026-01-15T09:29:00+00:00"
+ },
+ "sensor.bedroom_climate_temperature": {
+  "entityId": "sensor.bedroom_climate_temperature",
+  "state": "19.5",
+  "attributes": {
+   "device_class": "temperature",
+   "state_class": "measurement",
+   "unit_of_measurement": "°C",
+   "friendly_name": "Bedroom temperature"
+  },
+  "lastChanged": "2026-01-15T09:38:00+00:00",
+  "lastUpdated": "2026-01-15T09:38:00+00:00"
+ },
+ "sensor.bedroom_plug_energy": {
+  "entityId": "sensor.bedroom_plug_energy",
+  "state": "6.76",
+  "attributes": {
+   "device_class": "energy",
+   "state_class": "total_increasing",
+   "unit_of_measurement": "kWh",
+   "friendly_name": "Bedroom plug energy"
+  },
+  "lastChanged": "2026-01-15T09:20:00+00:00",
+  "lastUpdated": "2026-01-15T09:20:00+00:00"
+ },
+ "sensor.bedroom_plug_power": {
+  "entityId": "sensor.bedroom_plug_power",
+  "state": "0.0",
+  "attributes": {
+   "device_class": "power",
+   "state_class": "measurement",
+   "unit_of_measurement": "W",
+   "friendly_name": "Bedroom plug power"
+  },
+  "lastChanged": "2026-01-15T09:33:00+00:00",
+  "lastUpdated": "2026-01-15T09:33:00+00:00"
+ },
+ "sensor.bedroom_radiator_battery": {
+  "entityId": "sensor.bedroom_radiator_battery",
+  "state": "95",
+  "attributes": {
+   "device_class": "battery",
+   "state_class": "measurement",
+   "unit_of_measurement": "%",
+   "friendly_name": "Bedroom radiator valve"
+  },
+  "lastChanged": "2026-01-15T09:27:00+00:00",
+  "lastUpdated": "2026-01-15T09:27:00+00:00"
+ },
+ "sensor.bedroom_window_battery": {
+  "entityId": "sensor.bedroom_window_battery",
+  "state": "90",
+  "attributes": {
+   "device_class": "battery",
+   "state_class": "measurement",
+   "unit_of_measurement": "%",
+   "friendly_name": "Bedroom window sensor"
+  },
+  "lastChanged": "2026-01-15T09:20:00+00:00",
+  "lastUpdated": "2026-01-15T09:20:00+00:00"
+ },
+ "sensor.dimmer_switch_battery": {
+  "entityId": "sensor.dimmer_switch_battery",
+  "state": "65",
+  "attributes": {
+   "device_class": "battery",
+   "state_class": "measurement",
+   "unit_of_measurement": "%",
+   "friendly_name": "Dimmer switch"
+  },
+  "lastChanged": "2026-01-15T09:47:00+00:00",
+  "lastUpdated": "2026-01-15T09:47:00+00:00"
+ },
+ "sensor.front_door_battery": {
+  "entityId": "sensor.front_door_battery",
+  "state": "15",
+  "attributes": {
+   "device_class": "battery",
+   "state_class": "measurement",
+   "unit_of_measurement": "%",
+   "friendly_name": "Front door sensor"
+  },
+  "lastChanged": "2026-01-15T09:54:00+00:00",
+  "lastUpdated": "2026-01-15T09:54:00+00:00"
+ },
+ "sensor.hall_plug_energy": {
+  "entityId": "sensor.hall_plug_energy",
+  "state": "7.89",
+  "attributes": {
+   "device_class": "energy",
+   "state_class": "total_increasing",
+   "unit_of_measurement": "kWh",
+   "friendly_name": "Hallway plug energy"
+  },
+  "lastChanged": "2026-01-15T09:33:00+00:00",
+  "lastUpdated": "2026-01-15T09:33:00+00:00"
+ },
+ "sensor.hall_plug_power": {
+  "entityId": "sensor.hall_plug_power",
+  "state": "0.0",
+  "attributes": {
+   "device_class": "power",
+   "state_class": "measurement",
+   "unit_of_measurement": "W",
+   "friendly_name": "Hallway plug power"
+  },
+  "lastChanged": "2026-01-15T09:36:00+00:00",
+  "lastUpdated": "2026-01-15T09:36:00+00:00"
+ },
+ "sensor.kitchen_radiator_battery": {
+  "entityId": "sensor.kitchen_radiator_battery",
+  "state": "100",
+  "attributes": {
+   "device_class": "battery",
+   "state_class": "measurement",
+   "unit_of_measurement": "%",
+   "friendly_name": "Kitchen radiator valve"
+  },
+  "lastChanged": "2026-01-15T09:26:00+00:00",
+  "lastUpdated": "2026-01-15T09:26:00+00:00"
+ },
+ "sensor.kitchen_window_battery": {
+  "entityId": "sensor.kitchen_window_battery",
+  "state": "70",
+  "attributes": {
+   "device_class": "battery",
+   "state_class": "measurement",
+   "unit_of_measurement": "%",
+   "friendly_name": "Kitchen window sensor"
+  },
+  "lastChanged": "2026-01-15T09:30:00+00:00",
+  "lastUpdated": "2026-01-15T09:30:00+00:00"
+ },
+ "sensor.living_climate_battery": {
+  "entityId": "sensor.living_climate_battery",
+  "state": "100",
+  "attributes": {
+   "device_class": "battery",
+   "state_class": "measurement",
+   "unit_of_measurement": "%",
+   "friendly_name": "Living room climate sensor"
+  },
+  "lastChanged": "2026-01-15T09:22:00+00:00",
+  "lastUpdated": "2026-01-15T09:22:00+00:00"
+ },
+ "sensor.living_climate_humidity": {
+  "entityId": "sensor.living_climate_humidity",
+  "state": "44.0",
+  "attributes": {
+   "device_class": "humidity",
+   "state_class": "measurement",
+   "unit_of_measurement": "%",
+   "friendly_name": "Living room humidity"
+  },
+  "lastChanged": "2026-01-15T09:31:00+00:00",
+  "lastUpdated": "2026-01-15T09:31:00+00:00"
+ },
+ "sensor.living_climate_temperature": {
+  "entityId": "sensor.living_climate_temperature",
+  "state": "20.8",
+  "attributes": {
+   "device_class": "temperature",
+   "state_class": "measurement",
+   "unit_of_measurement": "°C",
+   "friendly_name": "Living room temperature"
+  },
+  "lastChanged": "2026-01-15T09:24:00+00:00",
+  "lastUpdated": "2026-01-15T09:24:00+00:00"
+ },
+ "sensor.living_plug_energy": {
+  "entityId": "sensor.living_plug_energy",
+  "state": "13.78",
+  "attributes": {
+   "device_class": "energy",
+   "state_class": "total_increasing",
+   "unit_of_measurement": "kWh",
+   "friendly_name": "Living room plug energy"
+  },
+  "lastChanged": "2026-01-15T09:29:00+00:00",
+  "lastUpdated": "2026-01-15T09:29:00+00:00"
+ },
+ "sensor.living_plug_power": {
+  "entityId": "sensor.living_plug_power",
+  "state": "35.0",
+  "attributes": {
+   "device_class": "power",
+   "state_class": "measurement",
+   "unit_of_measurement": "W",
+   "friendly_name": "Living room plug power"
+  },
+  "lastChanged": "2026-01-15T09:56:00+00:00",
+  "lastUpdated": "2026-01-15T09:56:00+00:00"
+ },
+ "sensor.living_radiator_1_battery": {
+  "entityId": "sensor.living_radiator_1_battery",
+  "state": "85",
+  "attributes": {
+   "device_class": "battery",
+   "state_class": "measurement",
+   "unit_of_measurement": "%",
+   "friendly_name": "Living room radiator valve 1"
+  },
+  "lastChanged": "2026-01-15T09:48:00+00:00",
+  "lastUpdated": "2026-01-15T09:48:00+00:00"
+ },
+ "sensor.living_radiator_2_battery": {
+  "entityId": "sensor.living_radiator_2_battery",
+  "state": "65",
+  "attributes": {
+   "device_class": "battery",
+   "state_class": "measurement",
+   "unit_of_measurement": "%",
+   "friendly_name": "Living room radiator valve 2"
+  },
+  "lastChanged": "2026-01-15T09:37:00+00:00",
+  "lastUpdated": "2026-01-15T09:37:00+00:00"
+ },
+ "sensor.living_window_battery": {
+  "entityId": "sensor.living_window_battery",
+  "state": "85",
+  "attributes": {
+   "device_class": "battery",
+   "state_class": "measurement",
+   "unit_of_measurement": "%",
+   "friendly_name": "Living room window sensor"
+  },
+  "lastChanged": "2026-01-15T09:37:00+00:00",
+  "lastUpdated": "2026-01-15T09:37:00+00:00"
+ },
+ "sensor.office_plug_energy": {
+  "entityId": "sensor.office_plug_energy",
+  "state": "8.93",
+  "attributes": {
+   "device_class": "energy",
+   "state_class": "total_increasing",
+   "unit_of_measurement": "kWh",
+   "friendly_name": "Office plug energy"
+  },
+  "lastChanged": "2026-01-15T09:24:00+00:00",
+  "lastUpdated": "2026-01-15T09:24:00+00:00"
+ },
+ "sensor.office_plug_power": {
+  "entityId": "sensor.office_plug_power",
+  "state": "62.4",
+  "attributes": {
+   "device_class": "power",
+   "state_class": "measurement",
+   "unit_of_measurement": "W",
+   "friendly_name": "Office plug power"
+  },
+  "lastChanged": "2026-01-15T09:49:00+00:00",
+  "lastUpdated": "2026-01-15T09:49:00+00:00"
+ },
+ "sensor.robot_vacuum_battery": {
+  "entityId": "sensor.robot_vacuum_battery",
+  "state": "100",
+  "attributes": {
+   "device_class": "battery",
+   "unit_of_measurement": "%",
+   "friendly_name": "Vacuum battery"
+  },
+  "lastChanged": "2026-01-15T09:51:00+00:00",
+  "lastUpdated": "2026-01-15T09:51:00+00:00"
+ },
+ "sensor.robot_vacuum_cleaning_area": {
+  "entityId": "sensor.robot_vacuum_cleaning_area",
+  "state": "42.5",
+  "attributes": {
+   "unit_of_measurement": "m²",
+   "friendly_name": "Cleaned area"
+  },
+  "lastChanged": "2026-01-15T09:27:00+00:00",
+  "lastUpdated": "2026-01-15T09:27:00+00:00"
+ },
+ "sensor.robot_vacuum_cleaning_time": {
+  "entityId": "sensor.robot_vacuum_cleaning_time",
+  "state": "38",
+  "attributes": {
+   "device_class": "duration",
+   "unit_of_measurement": "min",
+   "friendly_name": "Cleaning time"
+  },
+  "lastChanged": "2026-01-15T09:29:00+00:00",
+  "lastUpdated": "2026-01-15T09:29:00+00:00"
+ },
+ "sensor.robot_vacuum_filter_time_left": {
+  "entityId": "sensor.robot_vacuum_filter_time_left",
+  "state": "110",
+  "attributes": {
+   "device_class": "duration",
+   "unit_of_measurement": "h",
+   "friendly_name": "Filter"
+  },
+  "lastChanged": "2026-01-15T09:28:00+00:00",
+  "lastUpdated": "2026-01-15T09:28:00+00:00"
+ },
+ "sensor.robot_vacuum_last_clean_end": {
+  "entityId": "sensor.robot_vacuum_last_clean_end",
+  "state": "2026-01-14T08:00:00+00:00",
+  "attributes": {
+   "device_class": "timestamp",
+   "friendly_name": "Last clean end"
+  },
+  "lastChanged": "2026-01-15T09:51:00+00:00",
+  "lastUpdated": "2026-01-15T09:51:00+00:00"
+ },
+ "sensor.robot_vacuum_main_brush_time_left": {
+  "entityId": "sensor.robot_vacuum_main_brush_time_left",
+  "state": "240",
+  "attributes": {
+   "device_class": "duration",
+   "unit_of_measurement": "h",
+   "friendly_name": "Main brush"
+  },
+  "lastChanged": "2026-01-15T09:53:00+00:00",
+  "lastUpdated": "2026-01-15T09:53:00+00:00"
+ },
+ "sensor.robot_vacuum_sensor_time_left": {
+  "entityId": "sensor.robot_vacuum_sensor_time_left",
+  "state": "20",
+  "attributes": {
+   "device_class": "duration",
+   "unit_of_measurement": "h",
+   "friendly_name": "Sensor cleaning"
+  },
+  "lastChanged": "2026-01-15T09:28:00+00:00",
+  "lastUpdated": "2026-01-15T09:28:00+00:00"
+ },
+ "sensor.robot_vacuum_side_brush_time_left": {
+  "entityId": "sensor.robot_vacuum_side_brush_time_left",
+  "state": "75",
+  "attributes": {
+   "device_class": "duration",
+   "unit_of_measurement": "h",
+   "friendly_name": "Side brush"
+  },
+  "lastChanged": "2026-01-15T09:39:00+00:00",
+  "lastUpdated": "2026-01-15T09:39:00+00:00"
+ },
+ "sensor.terrace_climate_battery": {
+  "entityId": "sensor.terrace_climate_battery",
+  "state": "70",
+  "attributes": {
+   "device_class": "battery",
+   "state_class": "measurement",
+   "unit_of_measurement": "%",
+   "friendly_name": "Terrace climate sensor"
+  },
+  "lastChanged": "2026-01-15T09:43:00+00:00",
+  "lastUpdated": "2026-01-15T09:43:00+00:00"
+ },
+ "sensor.terrace_climate_humidity": {
+  "entityId": "sensor.terrace_climate_humidity",
+  "state": "64.0",
+  "attributes": {
+   "device_class": "humidity",
+   "state_class": "measurement",
+   "unit_of_measurement": "%",
+   "friendly_name": "Terrace humidity"
+  },
+  "lastChanged": "2026-01-15T09:29:00+00:00",
+  "lastUpdated": "2026-01-15T09:29:00+00:00"
+ },
+ "sensor.terrace_climate_temperature": {
+  "entityId": "sensor.terrace_climate_temperature",
+  "state": "5.5",
+  "attributes": {
+   "device_class": "temperature",
+   "state_class": "measurement",
+   "unit_of_measurement": "°C",
+   "friendly_name": "Terrace temperature"
+  },
+  "lastChanged": "2026-01-15T09:21:00+00:00",
+  "lastUpdated": "2026-01-15T09:21:00+00:00"
+ },
+ "switch.bedroom_ceiling": {
+  "entityId": "switch.bedroom_ceiling",
+  "state": "off",
+  "attributes": {
+   "friendly_name": "Bedroom Ceiling"
+  },
+  "lastChanged": "2026-01-15T09:45:00+00:00",
+  "lastUpdated": "2026-01-15T09:45:00+00:00"
+ },
+ "switch.bedroom_plug": {
+  "entityId": "switch.bedroom_plug",
+  "state": "off",
+  "attributes": {
+   "friendly_name": "Bedroom plug"
+  },
+  "lastChanged": "2026-01-15T09:23:00+00:00",
+  "lastUpdated": "2026-01-15T09:23:00+00:00"
+ },
+ "switch.hall_plug": {
+  "entityId": "switch.hall_plug",
+  "state": "on",
+  "attributes": {
+   "friendly_name": "Hallway plug"
+  },
+  "lastChanged": "2026-01-15T09:34:00+00:00",
+  "lastUpdated": "2026-01-15T09:34:00+00:00"
+ },
+ "switch.kitchen_spots": {
+  "entityId": "switch.kitchen_spots",
+  "state": "off",
+  "attributes": {
+   "friendly_name": "Kitchen Spots"
+  },
+  "lastChanged": "2026-01-15T09:26:00+00:00",
+  "lastUpdated": "2026-01-15T09:26:00+00:00"
+ },
+ "switch.kitchen_spots_relay": {
+  "entityId": "switch.kitchen_spots_relay",
+  "state": "on",
+  "attributes": {
+   "friendly_name": "Kitchen Spots relay"
+  },
+  "lastChanged": "2026-01-15T09:51:00+00:00",
+  "lastUpdated": "2026-01-15T09:51:00+00:00"
+ },
+ "switch.living_plug": {
+  "entityId": "switch.living_plug",
+  "state": "on",
+  "attributes": {
+   "friendly_name": "Living room plug"
+  },
+  "lastChanged": "2026-01-15T09:32:00+00:00",
+  "lastUpdated": "2026-01-15T09:32:00+00:00"
+ },
+ "switch.office_ceiling": {
+  "entityId": "switch.office_ceiling",
+  "state": "off",
+  "attributes": {
+   "friendly_name": "Office Ceiling"
+  },
+  "lastChanged": "2026-01-15T09:32:00+00:00",
+  "lastUpdated": "2026-01-15T09:32:00+00:00"
+ },
+ "switch.office_ceiling_relay": {
+  "entityId": "switch.office_ceiling_relay",
+  "state": "on",
+  "attributes": {
+   "friendly_name": "Office Ceiling relay"
+  },
+  "lastChanged": "2026-01-15T09:44:00+00:00",
+  "lastUpdated": "2026-01-15T09:44:00+00:00"
+ },
+ "switch.office_plug": {
+  "entityId": "switch.office_plug",
+  "state": "on",
+  "attributes": {
+   "friendly_name": "Office plug"
+  },
+  "lastChanged": "2026-01-15T09:44:00+00:00",
+  "lastUpdated": "2026-01-15T09:44:00+00:00"
+ },
+ "switch.terrace_relay": {
+  "entityId": "switch.terrace_relay",
+  "state": "on",
+  "attributes": {
+   "friendly_name": "Terrace relay"
+  },
+  "lastChanged": "2026-01-15T09:22:00+00:00",
+  "lastUpdated": "2026-01-15T09:22:00+00:00"
+ },
+ "todo.shopping_list": {
+  "entityId": "todo.shopping_list",
+  "state": "3",
+  "attributes": {
+   "friendly_name": "Shopping list"
+  },
+  "lastChanged": "2026-01-15T09:53:00+00:00",
+  "lastUpdated": "2026-01-15T09:53:00+00:00"
+ },
+ "update.home_assistant_core_update": {
+  "entityId": "update.home_assistant_core_update",
+  "state": "off",
+  "attributes": {
+   "device_class": null,
+   "auto_update": false,
+   "in_progress": false,
+   "skipped_version": null,
+   "supported_features": 23,
+   "title": "Home Assistant Core",
+   "installed_version": "2026.1.0",
+   "latest_version": "2026.1.0",
+   "friendly_name": "Home Assistant Core Update",
+   "entity_picture": "/api/brands/integration/homeassistant/icon.png"
+  },
+  "lastChanged": "2026-01-15T09:57:00+00:00",
+  "lastUpdated": "2026-01-15T09:57:00+00:00"
+ },
+ "update.home_assistant_operating_system_update": {
+  "entityId": "update.home_assistant_operating_system_update",
+  "state": "on",
+  "attributes": {
+   "device_class": null,
+   "auto_update": false,
+   "in_progress": false,
+   "skipped_version": null,
+   "supported_features": 23,
+   "title": "Home Assistant Operating System",
+   "installed_version": "16.2",
+   "latest_version": "16.3",
+   "friendly_name": "Home Assistant Operating System Update",
+   "entity_picture": "/api/brands/integration/homeassistant/icon.png"
+  },
+  "lastChanged": "2026-01-15T09:25:00+00:00",
+  "lastUpdated": "2026-01-15T09:25:00+00:00"
+ },
+ "update.living_climate_firmware": {
+  "entityId": "update.living_climate_firmware",
+  "state": "off",
+  "attributes": {
+   "device_class": "firmware",
+   "auto_update": false,
+   "in_progress": false,
+   "skipped_version": null,
+   "supported_features": 23,
+   "installed_version": "1.0.0",
+   "latest_version": "1.0.0",
+   "friendly_name": "Living room sensor"
+  },
+  "lastChanged": "2026-01-15T09:39:00+00:00",
+  "lastUpdated": "2026-01-15T09:39:00+00:00"
+ },
+ "vacuum.robot_vacuum": {
+  "entityId": "vacuum.robot_vacuum",
+  "state": "docked",
+  "attributes": {
+   "fan_speed_list": [
+    "quiet",
+    "balanced",
+    "turbo",
+    "max"
+   ],
+   "fan_speed": "balanced",
+   "friendly_name": "Robot vacuum",
+   "supported_features": 30524
+  },
+  "lastChanged": "2026-01-15T09:20:00+00:00",
+  "lastUpdated": "2026-01-15T09:20:00+00:00"
+ },
+ "weather.home": {
+  "entityId": "weather.home",
+  "state": "partlycloudy",
+  "attributes": {
+   "temperature": 9.0,
+   "temperature_unit": "°C",
+   "humidity": 70,
+   "pressure": 1016,
+   "pressure_unit": "hPa",
+   "wind_bearing": 220,
+   "wind_speed": 12,
+   "wind_speed_unit": "km/h",
+   "precipitation_unit": "mm",
+   "visibility_unit": "km",
+   "cloud_coverage": 40,
+   "uv_index": 1,
+   "attribution": "Demo data",
+   "friendly_name": "Home",
+   "supported_features": 3
+  },
+  "lastChanged": "2026-01-15T09:40:00+00:00",
+  "lastUpdated": "2026-01-15T09:40:00+00:00"
+ }
+}
